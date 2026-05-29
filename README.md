@@ -86,11 +86,9 @@ The dataset contains:
 * Test preparation information
 * Parental education details
 
----
 
-## Dashboard Preview
 
-![Student Performance Dashboard](image.png)
+
 
 ---
 
